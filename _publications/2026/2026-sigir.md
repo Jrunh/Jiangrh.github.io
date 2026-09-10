@@ -1,5 +1,5 @@
 ---
-title:          "Balanced Co-Clustering of Users and Items for Embedding Table Compression inRecommender Systems"
+title:          "Balanced Co-Clustering of Users and Items for Embedding Table Compression in Recommender Systems"
 date:           2026-07-19 00:01:00 +0800
 selected:       true
 pub:            "International ACM SIGIR Conference on Research and Development in Information Retrieval"
